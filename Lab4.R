@@ -2,7 +2,7 @@
 # Regularization and dimension reduction ####
 
 ## Ridge regression model ####
-install.packages("glmnet")
+# install.packages("glmnet")  # see packs.R
 library(glmnet)
 ?glmnet
 
@@ -68,7 +68,7 @@ mean((y[-train]-lasso.pred)^2)
 
 ## Dimension reduction via Principal Components Regression (PCR) ####
 
-install.packages("pls")
+# install.packages("pls")  # see packs.R
 library(pls)
 ?pcr
 
