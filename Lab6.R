@@ -4,7 +4,7 @@
 # the observations on the training set. Choose in CV the optimal cost parameter 
 # between 0.001,0.01,0.1,1,5,10,100. Estimate the test error.
 
-install.packages("e1071")
+# install.packages("e1071")  # see packs.R
 library(e1071)
 
 
