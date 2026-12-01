@@ -15,11 +15,12 @@ Two medical datasets from `ElemStatLearn`:
 | `Lab5.R` | Tree-based methods | Regression and classification trees with pruning (`tree`), bagging and random forests (`randomForest`), boosting (`gbm`) |
 | `Lab6.R` | Support vector machines | Linear, radial and polynomial kernels; cost, gamma and degree tuned by cross-validation (`e1071`) |
 
-`packs.R` loads every package used.
+## Data
+Both datasets come with the `ElemStatLearn` package (data from *The Elements of Statistical Learning* by Hastie, Tibshirani and Friedman), so nothing needs to be downloaded separately. `ElemStatLearn` is archived on CRAN; `packs.R` installs it from the CRAN archive together with any other missing packages.
 
 ## How to run
 ```r
-source("packs.R")   # load packages
+source("packs.R")   # install missing packages and load them
 source("Lab1.R")    # each lab runs on its own
 ```
 
