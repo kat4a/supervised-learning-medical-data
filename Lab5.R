@@ -65,8 +65,6 @@ text(tree.heart,cex=0.4,pretty=0)
 
 tree.pred.heart<-predict(tree.heart,heart.test,type="class")
 
-#kjhfkujbls
-
 set.seed(1234)
 cv.heart<-cv.tree(tree.heart,FUN=prune.misclass)
 cv.heart$size[which.min(cv.heart$dev)]
@@ -87,8 +85,6 @@ text(prune.heart2,pretty=0,cex=0.7)
 
 
 
-
-#hktfkytdy
 
 
 # Bagging, Random Forests ####
@@ -134,8 +130,6 @@ yhat.rf<-predict(rf.prostate,newdata=x[-train,])
 mean((x.test$lpsa-yhat.rf)^2) # 0.3548451
 
 ## Classification Trees ####
-
-#hktfkytdy
 
 # 10/03/2026
 # Boosting ####
