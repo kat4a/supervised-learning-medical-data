@@ -140,7 +140,7 @@ mean((x.test$lpsa-yhat.rf)^2) # 0.3548451
 # Choose the best number of trees among 25, 50, 100, 150.
 # Estimate the test error and compare it with that of bagging and random forests.
 
-install.packages('gbm')
+# install.packages('gbm')  # see packs.R
 library(gbm)
 ?gbm
 
